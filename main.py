@@ -1,9 +1,9 @@
 import os
 
 SENTENCE = (
-    "Dave watered me faithfully for nine days from the jug you "
-    "labelled weedkiller, so I died obedient, poisoned, and "
-    "technically weeded."
+    "Dave watered me faithfully for nine days from the jug "
+    "you labelled weedkiller, so I died obedient, poisoned, "
+    "and technically weeded."
 )
 
 
